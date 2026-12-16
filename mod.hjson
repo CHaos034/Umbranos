@@ -1,7 +1,7 @@
 name: umbranos
 displayName: Umbranos
 author: CHaos034
-description: My first campaign mod, includes new mechanics and strategy. wip
-version: pre-release for documentary 0.1
+description: My first campaign mod, includes new alternative mechanics and strategy. wip
+version: 0.2 beta
 minGameVersion: 160
 repo: CHaos034/Umbranos
