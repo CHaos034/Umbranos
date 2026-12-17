@@ -1,0 +1,14 @@
+type: Junction
+name: crossed-junction
+displayName: Crossed junction
+description: items going throughout rolling cylinders at the otherside
+speed: 0.15
+size: 1
+requirements: [
+   copper/1
+   brass/3
+]
+research: rolling-conveyor
+category: distribution
+pushUnits: false
+capacity: 1
