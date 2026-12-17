@@ -1,0 +1,23 @@
+type: ItemBridge
+name: header-ridge
+displayName: Header ridge
+description: Hangs items to distribute over structures
+transportTime: 0.05
+itemCapacity: 10
+moveArrows: true
+fadein: false
+fadeout: false
+alignmentArrows: 120
+arrowsPeriod: 30
+hasPower: false
+size: 1
+capacity: 10
+requirements: [
+   copper/4
+   brass/8
+]
+range: 5
+research: crossed-conveyor
+category: distribution
+pushUnits: false
+squareSprite: false
