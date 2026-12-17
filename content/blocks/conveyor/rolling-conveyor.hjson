@@ -1,0 +1,15 @@
+type: Conveyor
+name: rolling-conveyor
+displayName: "Rolling conveyor"
+description: distributes items by it's rolling cylinders
+speed: 0.025
+size: 1
+requirements: [
+   copper/1
+]
+research: brass
+category: distribution
+pushUnits: true
+
+bridgeReplacement: header-ridge
+junctionReplacement: crossed-junction
