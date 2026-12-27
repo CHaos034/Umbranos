@@ -6,7 +6,7 @@ speed: 0.15
 size: 1
 requirements: [
    copper/1
-   //brass/3
+   brass/3
 ]
 research: rolling-conveyor
 category: distribution
