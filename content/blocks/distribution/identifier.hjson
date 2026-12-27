@@ -4,5 +4,5 @@ transportSpeed: 1
 category: distribution
 requirements: [
    copper/3
-   //brass/4
+   brass/4
 ]
