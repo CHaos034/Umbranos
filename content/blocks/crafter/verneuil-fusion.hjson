@@ -7,7 +7,7 @@ itemCapacity: 10
 category: crafting
 requirements: [
    vitreous-ennamel/50
-   //brass/110
+   brass/110
    copper/60
    graphite/45
 ]
