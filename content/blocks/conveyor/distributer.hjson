@@ -1,9 +1,0 @@
-type: ductRouter
-name: distributer
-category: distribution
-rotatable: true
-squareSprite: false
-requirements: [
-   copper/1
-   brass/3
-]
