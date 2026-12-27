@@ -1,0 +1,4 @@
+type: Floor
+name: ash
+variants: 5
+wall: ash-wall

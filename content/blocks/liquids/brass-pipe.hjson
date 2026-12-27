@@ -1,0 +1,16 @@
+type: Conduit
+name: brass-pipe
+description: a basic pipe that doesn't show the liquid and their to designated direction
+speed: 0.28
+category: liquid
+rotatable: true
+hasLiquid: false
+liquidCapacity: 8
+outputsLiquid: true
+leaks: true
+squareSprite: false
+requirements: [
+   copper/1
+   //brass/2
+]
+padding: true

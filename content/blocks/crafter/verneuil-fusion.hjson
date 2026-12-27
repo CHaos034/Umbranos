@@ -1,0 +1,24 @@
+type: GenericCrafter
+name: verneuil-fusion
+description: no description yet
+health: 950
+size: 3
+itemCapacity: 10
+category: crafting
+requirements: [
+   vitreous-ennamel/50
+   //brass/110
+   copper/60
+   graphite/45
+]
+consumes: {
+   power: 0.8
+   items: [
+      sand/3
+   ]
+   liquids: [
+      hydrogen/0.08
+   ]
+}
+craftTime: 90
+outputItem: synthetic-sapphire/1

@@ -1,0 +1,14 @@
+type: LiquidRouter
+name: guage
+description: distributes liquids, also can be used to monitored liquids
+Speed: 0.073
+category: liquid
+requirements: [
+   copper/1
+   //brass/2
+   vitreous-ennamel/1
+]
+squareSprite: false
+hasLiquid: true
+liquidCapacity: 10
+padding: true

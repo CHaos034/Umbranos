@@ -1,0 +1,11 @@
+type: LiquidRouter
+name: cylindrical-tank
+requirements: [
+   //brass/40
+   vitreous-ennamel/15
+]
+liquidCapacity: 600
+squareSprite: false
+category: liquid
+size: 2
+padding: true
