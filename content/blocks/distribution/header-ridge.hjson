@@ -14,7 +14,7 @@ size: 1
 capacity: 10
 requirements: [
    copper/4
-   //brass/8
+   brass/8
 ]
 range: 5
 research: crossed-conveyor
