@@ -1,4 +1,4 @@
-type: Wall
+type: StaticWall
 name: blue-rhyolite-wall
 displayName: Blue rhyolite wall
 description: Blue-grey volcanic rock. Like lunar regolith
